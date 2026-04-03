@@ -219,11 +219,5 @@ In `development` mode, the error stack trace is included in the response for eas
 
 ## 🔗 Related
 
-- **Frontend:** [Internship Tracker Frontend](../track-frontend) — Built with Next.js & Tailwind CSS
+- **Frontend:** [Internship Tracker Frontend]([../track-frontend](https://github.com/krisjais/Intership-tracker)) — Built with Next.js & Tailwind CSS
 
----
-
-## 📄 License
-
-This project is licensed under the **ISC License**.
-#
